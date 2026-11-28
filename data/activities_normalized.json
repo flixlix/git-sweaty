@@ -7837,5 +7837,18 @@
     "start_date_local": "2026-11-26T17:10:01Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 120069.0,
+    "elevation_gain": 1494.0,
+    "id": "21156505829",
+    "moving_time": 16138.0,
+    "name": "Long(er) Again \u23f2\ufe0f",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-11-28T12:02:46Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
