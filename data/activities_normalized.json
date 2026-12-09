@@ -7863,5 +7863,31 @@
     "start_date_local": "2026-12-05T20:44:26Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 5432.6,
+    "elevation_gain": 117.0,
+    "id": "21274251279",
+    "moving_time": 1050.0,
+    "name": "\u2600 My Quads Mortgaged Themselves to the Headwind",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-08T14:41:07Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 131414.0,
+    "elevation_gain": 1291.0,
+    "id": "21274255549",
+    "moving_time": 16309.0,
+    "name": "Down with the Sickness \ud83e\udd12\u2b07\ufe0f",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-08T08:26:47Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]

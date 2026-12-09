@@ -5444,6 +5444,24 @@
       "type": "Workout",
       "url": "https://www.strava.com/activities/21242198998",
       "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 14,
+      "name": "\u2600 My Quads Mortgaged Themselves to the Headwind",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21274251279",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 8,
+      "name": "Down with the Sickness \ud83e\udd12\u2b07\ufe0f",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21274255549",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -10110,6 +10128,16 @@
           "distance": 120069.0,
           "elevation_gain": 1494.0,
           "moving_time": 16138.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21274251279",
+            "21274255549"
+          ],
+          "count": 2,
+          "distance": 136846.6,
+          "elevation_gain": 1408.0,
+          "moving_time": 17359.0
         }
       },
       "Run": {
@@ -10395,7 +10423,7 @@
       }
     }
   },
-  "generated_at": "2026-12-08T04:02:09.317452+00:00",
+  "generated_at": "2026-12-09T01:12:05.190140+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/79658528",
   "repo": "flixlix/git-sweaty",
