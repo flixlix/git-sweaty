@@ -5471,6 +5471,33 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21300342289",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 8,
+      "name": "\ud83c\udf2b TWELVE KILOMETRES OF FOG AT TWENTY SIX",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21328081200",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 9,
+      "name": "Marginaux CC \ud83e\udd1d",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21330915698",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 13,
+      "name": "\u2600 Outsourced My Legs to a Tailwind PR",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21332033864",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -10156,6 +10183,17 @@
           "distance": 45206.8,
           "elevation_gain": 403.0,
           "moving_time": 6157.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21328081200",
+            "21330915698",
+            "21332033864"
+          ],
+          "count": 3,
+          "distance": 100988.40000000001,
+          "elevation_gain": 682.0,
+          "moving_time": 12419.0
         }
       },
       "Run": {
@@ -10441,7 +10479,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:51:41.174922+00:00",
+  "generated_at": "2026-12-14T05:28:42.787697+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/79658528",
   "repo": "flixlix/git-sweaty",
