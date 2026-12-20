@@ -7941,5 +7941,18 @@
     "start_date_local": "2026-12-13T13:06:57Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21402868594",
+    "moving_time": 626.0,
+    "name": "Conquered Zero Kilometers in Ten Glorious Minutes",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-19T20:47:10Z",
+    "type": "Workout",
+    "year": 2026
   }
 ]

@@ -5498,6 +5498,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21332033864",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 20,
+      "name": "Conquered Zero Kilometers in Ten Glorious Minutes",
+      "subtype": "Workout",
+      "type": "Workout",
+      "url": "https://www.strava.com/activities/21402868594",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -10475,11 +10484,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 64.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21402868594"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 626.0
         }
       }
     }
   },
-  "generated_at": "2026-12-19T19:01:03.283345+00:00",
+  "generated_at": "2026-12-20T19:07:48.015686+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/79658528",
   "repo": "flixlix/git-sweaty",
