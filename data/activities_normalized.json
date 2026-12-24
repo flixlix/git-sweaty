@@ -7954,5 +7954,31 @@
     "start_date_local": "2026-12-19T20:47:10Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 76395.1,
+    "elevation_gain": 726.0,
+    "id": "21457010019",
+    "moving_time": 9455.0,
+    "name": "Merry Chrisler \ud83c\udf05\ud83d\ude01",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-24T12:54:01Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 5312.1,
+    "elevation_gain": 115.0,
+    "id": "21457010064",
+    "moving_time": 916.0,
+    "name": "\u2600 Iron Lungs Ablaze Through Fifteen Winter Minutes",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-24T16:29:14Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]

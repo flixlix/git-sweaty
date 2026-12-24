@@ -5507,6 +5507,24 @@
       "type": "Workout",
       "url": "https://www.strava.com/activities/21402868594",
       "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 12,
+      "name": "Merry Chrisler \ud83c\udf05\ud83d\ude01",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21457010019",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 16,
+      "name": "\u2600 Iron Lungs Ablaze Through Fifteen Winter Minutes",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21457010064",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -10203,6 +10221,16 @@
           "distance": 100988.40000000001,
           "elevation_gain": 682.0,
           "moving_time": 12419.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21457010019",
+            "21457010064"
+          ],
+          "count": 2,
+          "distance": 81707.20000000001,
+          "elevation_gain": 841.0,
+          "moving_time": 10371.0
         }
       },
       "Run": {
@@ -10497,7 +10525,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:28:52.156086+00:00",
+  "generated_at": "2026-12-24T20:29:47.583201+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/79658528",
   "repo": "flixlix/git-sweaty",
