@@ -7980,5 +7980,31 @@
     "start_date_local": "2026-12-24T16:29:14Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 58637.9,
+    "elevation_gain": 335.0,
+    "id": "21466108932",
+    "moving_time": 7266.0,
+    "name": "Sunny Crisis \u2600\ufe0f",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-25T16:17:27Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 5897.8,
+    "elevation_gain": 118.0,
+    "id": "21466109387",
+    "moving_time": 1126.0,
+    "name": "\ud83c\udf19 Evening Ride (Dec. - 25)",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-25T18:31:15Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
